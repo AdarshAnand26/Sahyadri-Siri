@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SahyadriSiri"
+        parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#0a3d62</item>
+        <item name="colorPrimaryDark">#063050</item>
+        <item name="colorAccent">#1a8cff</item>
+        <item name="android:windowBackground">#0a3d62</item>
+    </style>
+</resources>

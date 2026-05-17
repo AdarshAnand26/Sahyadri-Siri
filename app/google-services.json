@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "608246684494",
+    "project_id": "sahyadrisiri-2f7c2",
+    "storage_bucket": "sahyadrisiri-2f7c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608246684494:android:47cc939b438bda5a935c1f",
+        "android_client_info": {
+          "package_name": "com.sahyadri.siri"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "608246684494-9172us1vmqpim6p371kl58emr9mk2mc5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDI1NzkjL9CkWLmp4xf1-Jb44nUjiG3W0s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "608246684494-9172us1vmqpim6p371kl58emr9mk2mc5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
